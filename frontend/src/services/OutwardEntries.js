@@ -5,11 +5,11 @@ import { BUNDLE_CHECK } from "../constants/ActionType";
 const HOST = APICONFIG.HOST;
 const OUTWARDENTRIES_API = APICONFIG.OUTWARD_ENTRIES;
 
-const processScanOutwardEntries = async (mode,po_number,assortment_number,carton_box) => {
+const processScanOutwardEntries = async (mode,po_number,assortment_number,carton_box,session_id) => {
   try {
     const response = await axios.post(
       HOST + OUTWARDENTRIES_API.PROCESS_SCAN_OUTWARD_ENTRIES,
-      { mode,po_number,assortment_number,carton_box},   
+      { mode,po_number,assortment_number,carton_box,session_id},   
       { withCredentials: true }        // ✅ config (separate)
     );
 

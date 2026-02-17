@@ -25,13 +25,14 @@ import { APPCONFIG } from "../../config/AppConfig";
 
 function* processScanOutwardEntriesAsync(action) {
   try {
-    const { mode,po_number, assortment_number, carton_box } = action.payload;
+    const { mode,po_number, assortment_number, carton_box,session_id } = action.payload;
     const response = yield call(
       OUTWARDENTRIES_SERVICE.PROCESS_SCAN_OUTWARDENTRIES,
       mode,
       po_number,
       assortment_number,
-      carton_box
+      carton_box,
+      session_id
 
     );
     // axios-style: response.status === 200, response.data is the JSON body
