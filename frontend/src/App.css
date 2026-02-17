@@ -1,0 +1,1028 @@
+/* ================= Inventory Page ================= */
+.inventory-container {
+  margin: 0;
+  padding: 20px;
+  background: #ddeff5;
+  min-height: 100vh;
+}
+
+.inventory-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.inventory-title {
+  font-weight: bold;
+  margin: 0;
+}
+
+.inventory-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.inventory-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  background: #fff;
+}
+
+/* ================= Main Layout ================= */
+.main-layout {
+  min-height: 100vh;
+  overflow: hidden; /* prevent scrolling on main layout */
+}
+
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 64px;
+  background: #001529;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  color: white;
+}
+
+.main-content {
+  margin-top: 64px; /* below navbar */
+  margin-left: 220px; /* beside sidebar */
+  height: calc(100vh - 64px - 25px); /* subtract navbar + footer height */
+  overflow-y: auto; /* allow scrolling */
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+.main-footer {
+  position: fixed; /* fix footer at bottom */
+  bottom: 0;
+  left: 220px; /* align with content */
+  right: 0;
+  height: 25px;
+  text-align: center;
+  background: #fff;
+  padding: 5px;
+  padding-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-text {
+  font-weight: bold;
+}
+
+
+/* ================= Navbar ================= */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #001529;
+  padding: 0 16px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.navbar-title {
+  color: white;
+  margin: 0;
+  margin-left: 16px;
+  white-space: nowrap;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  border-radius: 24px;
+  padding: 4px 8px;
+  background-color: #ddeff5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.username {
+  color: black !important;
+  font-weight: 500;
+  white-space: nowrap;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.navbar-avatar {
+  background-color: #1890ff;
+}
+
+.logout-popover {
+  min-width: 80px;
+}
+
+/* ================= Outward Entries Page ================= */
+.outward-container {
+  background: #e6f2f7;
+  min-height: 100%;
+  padding: 20px;
+  height: auto !important;
+}
+
+.outward-title {
+  font-weight: bold;
+  margin: 0;
+}
+
+.outward-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.outward-fields {
+  margin-bottom: 20px;
+}
+
+.outward-total {
+  font-size: 18px;
+}
+
+.outward-input {
+  width: 60px;
+}
+
+.outward-weight {
+  text-align: right;
+  margin-left: 15px;
+}
+
+.outward-weight-value {
+  font-size: 16px;
+}
+
+/* Green highlight */
+.total-quantity-box.green {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color:black;
+  background-color: #89F336;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Red highlight */
+.total-quantity-box.red {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color:black;
+  background-color:red;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Highlight row when Mono Item checked */
+.highlight-row {
+  background-color: #fdaa48 !important;
+}
+/* ================= Purchase Order Page ================= */
+.purchase-order-container{
+  background: #ddeff5;
+  min-height: 100vh;
+  padding: 20px;
+  height: auto !important;
+  overflow-y: auto;
+}
+
+.po-title {
+  font-weight: bold;
+  margin: 0;
+}
+
+.po-card {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  padding: 16px;
+  background: #ffffff;
+  margin-top: 16px;
+}
+
+.po-header {
+  margin-bottom: 20px;
+}
+
+
+/* ================= Outward Scan Page ================= */
+.outwardscan-container {
+  background-color: #e6f2f8;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.outwardscan-title {
+  margin-bottom: 20px;
+}
+
+.outward-input {
+  width: 140px !important;
+  /* increased from 60px */
+}
+
+.outwardscan-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.outwardscan-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.filter-label {
+  font-weight: 500;
+}
+
+.filter-date {
+  border-radius: 6px;
+}
+
+.filter-input {
+  width: 200px;
+  border-radius: 6px;
+}
+
+.outwardscan-table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* ================= Sales Page ================= */
+.sales-container {
+  background: #ddeff5;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.sales-title {
+  margin: 0;
+  font-weight: bold;
+}
+
+.sales-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: none;
+}
+
+.sales-controls {
+  margin-bottom: 20px;
+}
+
+.sales-table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.sales-table .ant-table-thead>tr>th {
+  background-color: #fafafa !important;
+  color: #000 !important;
+  font-weight: 600;
+}
+
+.sales-table .ant-table-tbody>tr>td {
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+/* ================= Settings Page ================= */
+.settings-container {
+  background: #ddeff5;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.settings-title {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.settings-tabs .ant-tabs-nav {
+  margin-bottom: 16px;
+}
+
+.settings-card {
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+}
+
+.settings-form {
+  margin-top: 10px;
+}
+
+/* ================= Sales Graph ================= */
+.sales-graph-card {
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sales-graph-container {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+}
+
+.sales-graph-filter {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  cursor: pointer;
+  outline: none;
+}
+
+.sales-graph-filter:focus {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* ================= PO Table ================= */
+.po-table {
+  margin-top: 12px; /* smaller top margin */
+  max-width: 600px; /* limit overall table width */
+  width: 100%;
+}
+
+.po-size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px; /* smaller gap */
+}
+
+/* Shrink the card body */
+.po-table-card .ant-card-body {
+  padding: 2px !important; /* reduce padding */
+  max-height: 200px; /* reduce height */
+  overflow-y: auto;
+}
+
+/* Shrink the table rows */
+.po-table .ant-table-tbody > tr > td {
+  padding: 2px 6px !important; /* less padding */
+  font-size: 13px; /* smaller font */
+  line-height: 1.1;
+}
+
+/* Shrink table header */
+.po-table .ant-table-thead > tr > th {
+  padding: 4px 6px !important;
+  font-size: 13px;
+}
+
+/* Optional: shrink input fields in modal */
+.ant-modal-body input {
+  height: 28px;
+  font-size: 13px;
+  padding: 2px 6px;
+}
+
+/* Unique modal class */
+.edit-sizes-modal .ant-modal-content {
+  border-radius: 16px;           /* more rounded corners */
+  padding: 32px 36px;            /* larger padding inside modal */
+  /* background-color: #f5f7fa;      soft light background */
+  font-family: 'Segoe UI', sans-serif; 
+}
+
+/* Modal title */
+.edit-sizes-modal .ant-modal-header {
+  padding-bottom: 20px;
+}
+
+.edit-sizes-modal .ant-modal-title {
+  font-size: 22px;               /* larger title */
+  font-weight: 600;
+  color: #1a4b8c;
+}
+
+/* Space wrapper for each size row */
+.edit-sizes-modal .size-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;                     /* more gap between tag and input */
+  margin-bottom: 14px;           /* slightly larger spacing between rows */
+}
+
+/* Size Tag */
+.edit-sizes-modal .size-tag {
+  background-color: #e0f0ff;     /* lighter blue background */
+  color: #096dd9;
+  font-weight: 600;
+  font-size: 14px;               /* slightly bigger font */
+  min-width: 40px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+/* InputNumber styling */
+.edit-sizes-modal .size-input {
+  width: 90px;                   /* a bit wider input */
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Footer buttons row */
+.edit-sizes-modal .modal-footer-row {
+  margin-top: 28px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;                     /* space between cancel/save buttons */
+}
+
+/* Cancel button */
+.edit-sizes-modal .cancel-btn {
+  background-color: #f0f0f0;
+  border-color: #d9d9d9;
+  font-weight: 500;
+  padding: 6px 18px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+/* Save button */
+.edit-sizes-modal .save-btn {
+  background-color: #1a4b8c;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 18px;
+  border-radius: 6px;
+}
+
+/* Hover effects */
+.edit-sizes-modal .save-btn:hover {
+  background-color: #153d73;
+}
+
+.edit-sizes-modal .cancel-btn:hover {
+  background-color: #e6e6e6;
+}
+/* Make Table header sticky in AntD (if 'sticky' prop not enough) */
+.ant-table-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: white; /* same as table background */
+}
+/* Sticky summary row below header */
+.ant-table-summary {
+  position: sticky;
+  top: 0px; /* header height */
+  z-index: 9;
+}
+
+.summary-row td {
+  background: #d6b978 !important;
+  color: #000;
+  font-weight: 600;
+  text-align: center;
+  border-top: 1px solid #c4a85f;
+  border-bottom: 1px solid #c4a85f;
+}
+
+
+
+/* ================= Login Page ================= */
+.login-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: url("./assets/bg.jpg") no-repeat center center/cover;
+}
+
+.app-title {
+  color: rgb(7, 11, 73);
+  font-size: 68px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.login-card {
+  width: 350px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.login-title {
+  text-align: center;
+}
+
+/* ================= Sidebar ================= */
+.sidebar {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  bottom: 0;
+  width: 220px;
+  background: #001529;
+  overflow: auto;
+}
+
+/* ===============Red_Blink================= */
+@keyframes redBlinkOverlay {
+  0%   { background: rgba(241, 151, 34, 0.55); }
+  50%  { background: rgba(241, 151, 34, 0.85); }
+  100% { background: rgba(241, 151, 34, 0.55); }
+}
+
+.red-blink-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(241, 151, 34, 0.95);
+  animation: redBlinkOverlay 1s infinite;
+  z-index: 9999;
+  pointer-events: all;
+}
+
+/* ============ SHAKE + RED ALERT ============ */
+
+/* Red flash */
+@keyframes redBlinkOverlay {
+  0%   { background: rgba(241, 151, 34, 0.35); }
+  50%  { background: rgba(241, 151, 34, 0.7); }
+  100% { background: rgba(241, 151, 34, 0.35); }
+}
+
+/* Page shake */
+@keyframes pageShake {
+  0%   { transform: translate(0); }
+  10%  { transform: translate(-6px, 0); }
+  20%  { transform: translate(6px, 0); }
+  30%  { transform: translate(-6px, 0); }
+  40%  { transform: translate(6px, 0); }
+  50%  { transform: translate(-4px, 0); }
+  60%  { transform: translate(4px, 0); }
+  70%  { transform: translate(-2px, 0); }
+  80%  { transform: translate(2px, 0); }
+  100% { transform: translate(0); }
+}
+
+/* Red overlay */
+.red-blink-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 0, 0, 0.45);
+  animation: redBlinkOverlay 0.8s infinite;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* Shake target */
+.shake-page {
+  animation: pageShake 0.4s linear infinite;
+}
+@keyframes xPulse {
+  0%,100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.7; }
+}
+
+.x-mark-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
+
+.x-mark-overlay img {
+  width: 400px;      /* adjust size */
+  height: 400px;
+  /* opacity: 0.9; */
+}
+
+.highlight-row {
+  background-color: #fffbe6;
+}
+
+/* Bundle missing size highlight */
+.missing-size-row {
+  background-color: #ffccc7 !important;
+  font-weight: 600;
+}
+/* ================= Size Management Page ================= */
+.overlay-text {
+  position: absolute;
+  top: 75%;       /* slightly below the X mark */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;   /* or any contrasting color */
+  font-size: 36px; /* adjust as needed */
+  font-weight: bold;
+  z-index: 10000; /* above the X mark and overlay */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* optional for readability */
+}
+
+.size-page {
+  width: 30%;
+  height: 100%;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Header */
+.size-top-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.size-left-title {
+  font-size: 20px;
+  font-weight: 530;
+}
+
+.size-right-add {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.size-right-add input {
+  width: 180px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.size-table-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  height: 700px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollable table wrapper */
+.size-table-scroll {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+/* Table layout */
+.size-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.size-table th,
+.size-table td {
+  padding: 14px 8px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.size-table th {
+  background: #f3f6f9;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.size-table tbody tr:nth-child(even) {
+  background: #f8fbfd;
+}
+
+/* Icon cell alignment */
+.size-icon-cell {
+  justify-content: center;
+  gap: 8px;
+}
+
+.size-icon {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.size-icon.size-delete {
+  color: #ff4d4f;
+}
+
+/* Inputs in table cells */
+.size-table td input {
+  width: 100%;
+  max-width: 100px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  border: 1px solid #1677ff;
+  box-sizing: border-box;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .size-top-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .size-right-add input {
+    width: 100%;
+  }
+}
+
+
+/* ================= Add PO Component ================= */
+
+.ant-table-body::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.ant-table-body::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.2);
+  border-radius: 4px;
+}
+
+.compact-row td {
+  padding: 6px 8px;
+}
+
+.ant-table-thead > tr > th {
+  padding: 6px 8px;
+  font-size: 13px;
+}
+
+
+/* ===== Card Container ===== */
+.ant-card {
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  border: none;
+}
+
+/* ===== Page Titles ===== */
+.ant-typography h2,
+.ant-typography h3 {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* ===== Search Input ===== */
+.ant-input-affix-wrapper {
+  border-radius: 10px;
+  height: 40px;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ant-input-affix-wrapper:hover,
+.ant-input-affix-wrapper-focused {
+  border-color: #1a4b8c;
+  box-shadow: 0 0 0 2px rgba(26, 75, 140, 0.15);
+}
+
+/* ===== Primary Buttons ===== */
+.ant-btn-primary {
+  height: 40px;
+  border-radius: 10px;
+  font-weight: 500;
+  padding: 0 18px;
+  box-shadow: 0 6px 16px rgba(26, 75, 140, 0.25);
+}
+
+/* ===== Secondary Buttons ===== */
+.ant-btn {
+  border-radius: 10px;
+  height: 38px;
+}
+
+/* ===== Print Button ===== */
+.ant-btn-default {
+  background: #fff;
+}
+
+/* ===== Tables ===== */
+.ant-table {
+  margin-top: 12px;
+}
+
+.ant-table-container {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ant-table-thead > tr > th {
+  background: #f8fafc;
+  font-weight: 600;
+  color: #334155;
+  padding: 14px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #f8fafc;
+}
+
+/* ===== Table Links (PO Number) ===== */
+.ant-btn-link {
+  font-weight: 500;
+  color: #1a4b8c;
+}
+
+.ant-btn-link:hover {
+  color: #163b6c;
+}
+
+/* ===== Amount Columns ===== */
+.ant-table td:last-child,
+.ant-table th:last-child {
+  padding-right: 20px;
+}
+
+/* ===== Tags (Type / Category) ===== */
+.ant-tag {
+  border-radius: 6px;
+  padding: 2px 10px;
+  font-weight: 500;
+}
+
+/* ===== Details Header ===== */
+.po-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.po-details-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Items Count Badge ===== */
+.items-count {
+  background: #e0edff;
+  color: #1a4b8c;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* ===== Summary Row ===== */
+.ant-table-summary td {
+  background: #f1f7ff;
+  font-weight: 600;
+  border-top: 1px solid #dbeafe;
+}
+
+/* ===== Modal ===== */
+.ant-modal-content {
+  border-radius: 16px;
+  padding: 8px;
+}
+
+.ant-modal-header {
+  border-bottom: none;
+  padding: 20px 24px;
+}
+
+.ant-modal-title {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ant-modal-body {
+  padding: 0 24px 16px;
+}
+
+.ant-modal-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* ===== Form Inputs ===== */
+.ant-input,
+.ant-picker,
+.ant-select-selector,
+.ant-input-number {
+  border-radius: 10px !important;
+  height: 38px;
+}
+
+.ant-input-number {
+  width: 60px;
+}
+
+/* ===== Line Item Cards ===== */
+.ant-card-small {
+  border: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.ant-card-small:hover {
+  border-color: #1a4b8c;
+}
+
+/* ===== Size Tags ===== */
+.ant-tag {
+  background: #f1f5f9;
+  border: none;
+}
+
+/* ===== Add Row Button ===== */
+.ant-btn-dashed {
+  border-radius: 12px;
+  height: 44px;
+  font-weight: 500;
+}
+
+/* ===== Modal Footer Buttons ===== */
+.ant-modal-footer .ant-btn {
+  min-width: 90px;
+}
+
+/* ===== Scrollbar (Details Table) ===== */
+.ant-table-body::-webkit-scrollbar {
+  height: 8px;
+}
+
+.ant-table-body::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 8px;
+}
+
+.ant-table-body::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+/* ===== Print Mode ===== */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .ant-btn,
+  .ant-input,
+  .ant-select,
+  .ant-picker,
+  .ant-modal {
+    display: none !important;
+  }
+
+  .ant-card {
+    box-shadow: none !important;
+  }
+}
+.print-button{
+    border: 2px solid rgb(24, 26, 24);
+}

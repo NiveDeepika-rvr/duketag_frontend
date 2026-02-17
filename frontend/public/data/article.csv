@@ -1,0 +1,4 @@
+key,itemCode,itemName,article_no,style,size,colour,companyCode,companyName
+0,I001,Shirt,A100,Casual,M,yellow,C001,ABC Garments
+1,I002,Pant,A101,Formal,L,Black,C001,ABC Garments
+2,I003,T-Shirt,A102,Sports,S,White,C002,XYZ Clothing
